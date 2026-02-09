@@ -1,0 +1,14 @@
+.idea/
+
+__pycache__/
+*.pyc
+
+data/
+*.mp4
+
+weights/
+runs/
+
+*.docx
+*.log
+*.tmp
